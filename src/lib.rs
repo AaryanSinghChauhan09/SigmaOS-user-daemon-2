@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-user-daemon-2: user daemon 2 component model.
 //!
 //! Real implementation: daemons, events, validation, deterministic storage.
