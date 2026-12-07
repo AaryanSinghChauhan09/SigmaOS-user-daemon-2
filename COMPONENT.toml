@@ -10,3 +10,9 @@ description = "SigmaOS sigmaos-user-daemon-2 component"
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-user-daemon"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-user-daemon. Repo archived (reversible via unarchive)."
