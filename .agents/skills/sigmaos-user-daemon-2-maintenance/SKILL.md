@@ -1,6 +1,6 @@
 ---
 name: sigmaos-user-daemon-2-maintenance
-description: Maintain SigmaOS-user-daemon-2 (sigmaos): SigmaOS sigmaos-user-daemon-2 component
+description: "Maintain SigmaOS-user-daemon-2 (sigmaos): SigmaOS sigmaos-user-daemon-2 component"
 ---
 
 # SigmaOS-user-daemon-2 Maintenance & Parity Skill
