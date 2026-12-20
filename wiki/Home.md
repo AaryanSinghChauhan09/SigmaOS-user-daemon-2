@@ -1,6 +1,6 @@
 # SigmaOS-user-daemon-2
 
-SigmaOS sigmaos-user-daemon-2 component
+User daemon 2 component for SigmaOS.
 
 ## Overview
 
