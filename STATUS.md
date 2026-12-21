@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS sigmaos-user-daemon-2 component
+- **Description:** user manager runtime inspection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `sigmaos-user-daemon-2` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
