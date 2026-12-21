@@ -6,6 +6,12 @@
 - **Implementation:** Rust crate — 1 source file(s), ~144 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-user-daemon`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-user-daemon. Repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
