@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-user-daemon-2
-- **Description:** SigmaOS sigmaos-user-daemon-2 component
+- **Description:** User daemon 2 component for SigmaOS
 - **Implementation:** Rust crate — 1 source file(s), ~144 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 2
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
