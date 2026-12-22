@@ -1,6 +1,6 @@
 # SigmaOS-user-daemon-2
 
-- **Description:** User daemon 2 component for SigmaOS
+- **Description:** user manager runtime inspection
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~144 non-empty LOC
