@@ -3,7 +3,7 @@ name = "SigmaOS-user-daemon-2"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS user-daemon-2 component"
+description = "user manager runtime inspection"
 
 [lib]
 name = "user_daemon_2"
